@@ -110,3 +110,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .grid img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .grid figcaption{padding:10px 14px;font-size:14px;color:#cfc8ba}
 @media(max-width:700px){.grid{grid-template-columns:1fr}}
+
+.enq{max-width:620px;margin:0 auto 34px;padding:26px;background:rgba(20,20,20,.94);border:1px solid var(--line);border-radius:16px;text-align:left}
+.enq h3{font-size:28px;margin-bottom:8px}.enq .fnote{color:var(--mute);font-size:15px;margin-bottom:16px}.enq .fnote a{color:var(--gold2)}
+.enq label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+.enq input,.enq textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;font:16px/1.5 Inter,system-ui,sans-serif;color:var(--ink);background:#0f0f0f;border:1px solid #555;border-radius:10px}
+.enq input:focus-visible,.enq textarea:focus-visible{outline:2px solid var(--gold2);outline-offset:1px}
+.enq [aria-invalid=true]{border-color:#ff8a7a}
+.enq .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.enq .frow{grid-template-columns:1fr;gap:0}}
+.enq .hp{position:absolute;left:-9999px;width:1px;height:1px}
+.enq button{border:0;cursor:pointer;font-family:inherit}.enq button[disabled]{opacity:.6}
+.enq .fmsg{margin-top:12px;font-size:15px}.enq .fmsg:empty{display:none}.enq .fmsg a{color:var(--gold2);font-weight:700}
